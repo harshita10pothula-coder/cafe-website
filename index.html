@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Treats Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Tasty Treats &#9749;</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="top-buttons">
+    <button id="darkBtn">&#127769; Dark Mode</button>
+    <div class="cart-box">&#128722; Cart: <span id="cart-count">0</span></div>
+  </div>
+</header>
+
+<section data-page="home" class="hero">
+  <h2>Fresh &amp; Delicious Food</h2>
+  <p>Handcrafted meals made with love &mdash; warm, fresh, and served with a smile.</p>
+  <button onclick="location.hash='#menu'">Explore Our Menu</button>
+</section>
+
+<div data-page="menu">
+  <section class="search-section">
+    <input type="text" id="search" placeholder="Search your favourite food...">
+  </section>
+  <section class="buttons">
+    <button onclick="showCategory('All')">All</button>
+    <button onclick="showCategory('Fast Food')">Fast Food</button>
+    <button onclick="showCategory('Drink')">Drinks</button>
+    <button onclick="showCategory('Dessert')">Desserts</button>
+  </section>
+  <section id="menu-section">
+    <h2 class="title">Our Menu</h2>
+    <div id="menu"></div>
+  </section>
+</div>
+
+<section data-page="about" id="about">
+  <h2>About Us</h2>
+  <p>Welcome to <b>Tasty Treats</b>! We serve delicious burgers, pizzas, desserts, coffee, and many more tasty dishes. Our goal is to provide fresh food with the best quality and affordable prices in a warm, welcoming atmosphere.</p>
+</section>
+
+<section data-page="contact" id="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 Tasty Treats Cafe</p>
+  <p>Made with &#10084;&#65039; using HTML, CSS &amp; JavaScript</p>
+</footer>
+
+<button id="topBtn">&#8593;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
